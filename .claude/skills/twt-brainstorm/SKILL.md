@@ -1,9 +1,9 @@
 ---
-name: brainstorm
-description: Talk through an idea for a LinkedIn/X article or post with Dhanush (his thoughts, feelings, what he watched or read, the picture in his head), then create its folder and write the brainstorm notes and Draft v1 in draft.md. Use for /brainstorm, "I have an idea for a post/article", or "let's brainstorm".
+name: twt-brainstorm
+description: Talk through an idea for a LinkedIn/X article or post with Dhanush (his thoughts, feelings, what he watched or read, the picture in his head), then create its folder and write the brainstorm notes and Draft v1 in draft.md. Use for /twt-brainstorm, "I have an idea for a post/article", or "let's brainstorm".
 ---
 
-# /brainstorm
+# /twt-brainstorm
 
 The first step of every article and post. Dhanush talks, you listen, ask good questions, and turn what he said into a folder with notes and a first draft. The draft has to sound like him and contain only his experiences.
 
@@ -31,7 +31,7 @@ Ask **one question per message**, at most 5 in a round, and stop early if you ha
 - **The feeling.** What did it feel like then? (one honest word is enough)
 - **The proof.** Do you have a number, screenshot, error, file or recording from this?
 - **Your take.** Where do you disagree with what you watched/read? What do the docs leave out?
-- **The image.** What exactly do you see in your head? (this feeds /thumbnail-design)
+- **The image.** What exactly do you see in your head? (this feeds /twt-thumbnail-design)
 - **Who it's for, and what you're not covering.**
 - **Post or article?** Only ask if it isn't clear. Rough guide: one idea + one moment → post; a story with several steps, a named model or code → article.
 
@@ -86,6 +86,6 @@ Leave the opinions section empty for him. Run the voice rules and the AI-smell b
 
 ## Step 6: Hand over
 
-Tell him in 2–3 lines: where the folder is, what's in Draft v1, and the next step: "Read it, add your opinions under *My opinions on Draft v1* (or just tell me), then run /article or /post for the final cut." If he tells you opinions in chat, copy them word for word under that heading with the date.
+Tell him in 2–3 lines: where the folder is, what's in Draft v1, and the next step: "Read it, add your opinions under *My opinions on Draft v1* (or just tell me), then run /twt-article or /twt-post for the final cut." If he tells you opinions in chat, copy them word for word under that heading with the date.
 
-If the chat had useful context beyond the notes (links, decisions), mention that /add-memory can save it to `MEMORY.md`.
+If the chat had useful context beyond the notes (links, decisions), mention that /twt-add-memory can save it to `MEMORY.md`.

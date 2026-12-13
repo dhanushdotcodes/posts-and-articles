@@ -29,13 +29,13 @@ posts/<YYYY-MM-DD>-<slug>/        one folder per standalone post
 <folder>/
   resource.md        what I read, watched or used to learn this (quick look)
   draft.md           brainstorm notes, every draft, and every opinion I added (nothing is ever deleted)
-  final.md           the final cut, written by /article or /post (overwritten on each new final cut; old ones move to draft.md)
-  campaign.md        articles only: build-up + follow-up posts for the campaign, written by /post
-  MEMORY.md          context pulled from Claude conversations by /add-memory (append-only)
+  final.md           the final cut, written by /twt-article or /twt-post (overwritten on each new final cut; old ones move to draft.md)
+  campaign.md        articles only: build-up + follow-up posts for the campaign, written by /twt-post
+  MEMORY.md          context pulled from Claude conversations by /twt-add-memory (append-only)
   assets/
     raw/             raw material: screenshots, screen recordings, photos, music, exports
-    final-cut/       finished pieces: thumbnails/covers from /thumbnail-design, edited videos from /edit-video
-    RENAMES.md       log written by /rename-assets (old name → new name)
+    final-cut/       finished pieces: thumbnails/covers from /twt-thumbnail-design, edited videos from /twt-edit-video
+    RENAMES.md       log written by /twt-rename-assets (old name → new name)
 ```
 
 `final.md`, `campaign.md`, `MEMORY.md` and `RENAMES.md` only appear once the skill that writes them has run.
@@ -57,7 +57,7 @@ Each skill moves the status forward when it finishes its step. Never move it bac
 
 ## Asset names
 
-Used by /rename-assets, /thumbnail-design and /edit-video. Only `a-z`, `0-9`, `-` and the extension.
+Used by /twt-rename-assets, /twt-thumbnail-design and /twt-edit-video. Only `a-z`, `0-9`, `-` and the extension.
 
 Raw (in `assets/raw/`):
 

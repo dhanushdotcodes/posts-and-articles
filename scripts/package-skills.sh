@@ -15,18 +15,18 @@ for dir in "$root"/.claude/skills/*/; do
   mkdir -p "$tmp/$name/references"
   cp "$root/guides/STRUCTURE.md" "$tmp/$name/references/"
   case "$name" in
-    brainstorm|article|post)
+    twt-brainstorm|twt-article|twt-post)
       cp "$root/guides/ARTICLE_RULES.md" "$root/guides/POSTS_PLAYBOOK.md" "$tmp/$name/references/"
       ;;
   esac
   case "$name" in
-    brainstorm|post)
+    twt-brainstorm|twt-post)
       cp "$root/guides/HOOKS.md" "$root/guides/reference/x-hooks-swipe-file.jpg" "$tmp/$name/references/"
       ;;
   esac
-  # copy the templates so /brainstorm and /add-memory can create folders anywhere
+  # copy the templates so /twt-brainstorm and /twt-add-memory can create folders anywhere
   case "$name" in
-    brainstorm|add-memory)
+    twt-brainstorm|twt-add-memory)
       cp -R "$root/templates" "$tmp/$name/references/templates"
       ;;
   esac

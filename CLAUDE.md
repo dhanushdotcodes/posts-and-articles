@@ -1,4 +1,4 @@
-# posts-and-articles
+# twt (posts-and-articles)
 
 Dhanush D's workspace for LinkedIn and X articles and posts. Byline: **Dhanush D**.
 
@@ -12,15 +12,15 @@ Dhanush D's workspace for LinkedIn and X articles and posts. Byline: **Dhanush D
 ## The flow
 
 ```
-/brainstorm  → talk the idea through, create the folder, write brainstorm notes + Draft v1 in draft.md
+/twt-brainstorm  → talk the idea through, create the folder, write brainstorm notes + Draft v1 in draft.md
 (I read Draft v1 and add "My opinions on Draft v1" in draft.md)
-/article     → final cut of an article into final.md          (articles/)
-/post        → final cut of a standalone post into final.md   (posts/)
+/twt-article     → final cut of an article into final.md          (articles/)
+/twt-post        → final cut of a standalone post into final.md   (posts/)
              → or the campaign posts for an article into campaign.md
-/thumbnail-design → covers and 16:9 images with Claude Design → assets/final-cut/
-/edit-video  → subtitles, background music, muting voice → assets/final-cut/
-/rename-assets → tidy names in assets/raw and assets/final-cut
-/add-memory  → copy useful context from a Claude conversation into MEMORY.md of a folder
+/twt-thumbnail-design → covers and 16:9 images with Claude Design → assets/final-cut/
+/twt-edit-video  → subtitles, background music, muting voice → assets/final-cut/
+/twt-rename-assets → tidy names in assets/raw and assets/final-cut
+/twt-add-memory  → copy useful context from a Claude conversation into MEMORY.md of a folder
 ```
 
 ## Rules that apply to every skill

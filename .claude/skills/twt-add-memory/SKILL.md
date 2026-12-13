@@ -1,11 +1,11 @@
 ---
-name: add-memory
-description: Save useful context from the current Claude conversation (ideas, decisions, Dhanush's opinions, things learned, links) into MEMORY.md of the post or article folder he names, creating the folder if he asks. Use for /add-memory, "add this to my post", or "save this chat to the article".
+name: twt-add-memory
+description: Save useful context from the current Claude conversation (ideas, decisions, Dhanush's opinions, things learned, links) into MEMORY.md of the post or article folder he names, creating the folder if he asks. Use for /twt-add-memory, "add this to my post", or "save this chat to the article".
 ---
 
-# /add-memory
+# /twt-add-memory
 
-Takes what matters from **this conversation** and appends it to `MEMORY.md` in a post or article folder, so /article and /post can use it later.
+Takes what matters from **this conversation** and appends it to `MEMORY.md` in a post or article folder, so /twt-article and /twt-post can use it later.
 
 ## Steps
 

@@ -1,9 +1,9 @@
 ---
-name: thumbnail-design
-description: Design the cover image for Dhanush's X article (5:2) and LinkedIn article (16:9), or a 16:9 image for an X/LinkedIn post, using Claude Design, and save the chosen one in the folder's assets/final-cut. Use for /thumbnail-design, "make the cover", "thumbnail for my article", or "16:9 image for this post".
+name: twt-thumbnail-design
+description: Design the cover image for Dhanush's X article (5:2) and LinkedIn article (16:9), or a 16:9 image for an X/LinkedIn post, using Claude Design, and save the chosen one in the folder's assets/final-cut. Use for /twt-thumbnail-design, "make the cover", "thumbnail for my article", or "16:9 image for this post".
 ---
 
-# /thumbnail-design
+# /twt-thumbnail-design
 
 Makes covers and post images in **Claude Design** (the Design artifact type), sized for X and LinkedIn, and files the finished PNGs in `assets/final-cut/`.
 
@@ -43,14 +43,14 @@ These covers must not look AI-made.
 1. List the artifact types and create from the **Design** type. Follow the instructions the type returns.
 2. Make **2–3 directions** at the exact canvas size(s) above, each with a one-line note on the idea behind it. For an article, make the X 5:2 and LinkedIn 16:9 versions of each direction as a matching pair.
 3. Let Dhanush pick and tweak. Iterate on the chosen one only.
-4. Export PNG at the exact size if the Design type can export here, and save it to `assets/final-cut/`. If you can't export here, tell him to download the PNG from the design and drop it into `assets/final-cut/` (any name), then run /rename-assets.
+4. Export PNG at the exact size if the Design type can export here, and save it to `assets/final-cut/`. If you can't export here, tell him to download the PNG from the design and drop it into `assets/final-cut/` (any name), then run /twt-rename-assets.
 
 ### In Claude Code (no Claude Design)
 
 Build each design as a single HTML file with a fixed-size `<body>` at the canvas size, save it in `assets/raw/` as `<slug>-raw-<NN>-cover-source.html`, and render it:
 
 ```
-python3 .claude/skills/thumbnail-design/scripts/render.py <file.html> <out.png> --width 1500 --height 600
+python3 .claude/skills/twt-thumbnail-design/scripts/render.py <file.html> <out.png> --width 1500 --height 600
 ```
 
 (Needs `pip install playwright && playwright install chromium` once.) Show him the PNGs and iterate.

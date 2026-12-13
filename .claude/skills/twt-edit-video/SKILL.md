@@ -1,13 +1,13 @@
 ---
-name: edit-video
-description: Edit a video Dhanush shares for an X/LinkedIn post or article: add subtitles, add background music, mute his voice (or all audio), and save the result in the folder's assets/final-cut. Use for /edit-video, "add subtitles", "add bgm", "mute the voice", or "edit this video".
+name: twt-edit-video
+description: Edit a video Dhanush shares for an X/LinkedIn post or article: add subtitles, add background music, mute his voice (or all audio), and save the result in the folder's assets/final-cut. Use for /twt-edit-video, "add subtitles", "add bgm", "mute the voice", or "edit this video".
 ---
 
-# /edit-video
+# /twt-edit-video
 
 Does three edits, alone or together: **subtitles**, **background music**, **mute voice**. The source stays untouched in `assets/raw/`; results go to `assets/final-cut/`.
 
-Script: `.claude/skills/edit-video/scripts/edit_video.py` (ffmpeg; subtitles also need `pip install faster-whisper`). Run `python3 … --help` for every option.
+Script: `.claude/skills/twt-edit-video/scripts/edit_video.py` (ffmpeg; subtitles also need `pip install faster-whisper`). Run `python3 … --help` for every option.
 
 ## Before you start
 

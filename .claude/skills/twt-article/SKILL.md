@@ -1,17 +1,17 @@
 ---
-name: article
-description: Turn Dhanush's article draft and his opinions in draft.md into the final cut of the article (LinkedIn version, X version, share post, teaser, Phase 2 material) in final.md, following ARTICLE_RULES. Use for /article, "final cut of my article", or "finish the article".
+name: twt-article
+description: Turn Dhanush's article draft and his opinions in draft.md into the final cut of the article (LinkedIn version, X version, share post, teaser, Phase 2 material) in final.md, following ARTICLE_RULES. Use for /twt-article, "final cut of my article", or "finish the article".
 ---
 
-# /article
+# /twt-article
 
-Makes the **final cut** of an article from its folder in `articles/`. The draft already exists (from /brainstorm). Your job is to apply every opinion Dhanush added, close the gaps, and hand over the full ARTICLE_RULES §8 package.
+Makes the **final cut** of an article from its folder in `articles/`. The draft already exists (from /twt-brainstorm). Your job is to apply every opinion Dhanush added, close the gaps, and hand over the full ARTICLE_RULES §8 package.
 
 ## Before you start
 
 1. Find the repo as `guides/STRUCTURE.md` describes. If it can't be found, use `references/` next to this file and ask where the repo is before writing.
 2. Read in full: `guides/ARTICLE_RULES.md`, `guides/STRUCTURE.md`, and the sections of `guides/POSTS_PLAYBOOK.md` that the share post and teaser use (§2, §3).
-3. Pick the folder. If Dhanush named it, use that. Otherwise list the `articles/` folders whose status isn't `posted` (newest first) and ask which one. If he names a folder that doesn't exist, say so and suggest /brainstorm. Don't create it here.
+3. Pick the folder. If Dhanush named it, use that. Otherwise list the `articles/` folders whose status isn't `posted` (newest first) and ask which one. If he names a folder that doesn't exist, say so and suggest /twt-brainstorm. Don't create it here.
 
 ## Step 1: Read everything in the folder
 
@@ -43,7 +43,7 @@ Follow ARTICLE_RULES exactly:
 
 Output exactly the §8 format into `final.md`. If `final.md` already exists, first append its old content to `draft.md` under `## Previous final cut (<date>)`, then overwrite `final.md`.
 
-Add a `### Visuals needed` entry for each cover: `X cover 5:2` and `LinkedIn cover 16:9`, which /thumbnail-design will make.
+Add a `### Visuals needed` entry for each cover: `X cover 5:2` and `LinkedIn cover 16:9`, which /twt-thumbnail-design will make.
 
 ## Step 4: Check and hand over
 
@@ -52,6 +52,6 @@ Run the ARTICLE_RULES §9 checklist. Fix anything that fails. In `draft.md`, set
 Tell Dhanush in a few lines:
 - the final title and the one idea
 - the open items (if any)
-- next steps: `/thumbnail-design` for the covers, `/post` for the campaign posts (it reads the Phase 2 material you just wrote).
+- next steps: `/twt-thumbnail-design` for the covers, `/twt-post` for the campaign posts (it reads the Phase 2 material you just wrote).
 
 When he pastes results back after publishing (§10), add the row to a `## Results` table at the end of `final.md`, and every few campaigns look across all `articles/*/final.md` results to tell him which types and hooks work for his audience.
